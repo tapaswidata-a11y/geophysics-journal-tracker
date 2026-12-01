@@ -18,7 +18,8 @@
       ],
       "description": "Multidisciplinary quick-response studies, tectonic contexts, and hazard insights from the 2026 earthquake sequences in northern South America and southern Central America.",
       "url": "https://www.seismosoc.org/publications/srl-focus-sections/",
-      "verifiedDate": "2026-12-01"
+      "verifiedDate": "2026-12-01",
+      "link": "https://www.seismosoc.org/publications/calls-papers/srl-call-for-papers-18/"
     },
     {
       "id": "srl-optical-seismic-sensing-2027",
@@ -37,7 +38,8 @@
       ],
       "description": "Emerging implementations of Distributed Acoustic Sensing (DAS) and optical fiber technologies across seismology, noise interferometry, and hazard monitoring.",
       "url": "https://www.seismosoc.org/publications/srl-focus-sections/",
-      "verifiedDate": "2026-12-01"
+      "verifiedDate": "2026-12-01",
+      "link": "https://www.seismosoc.org/publications/calls-papers/srl-call-for-papers-17/"
     },
     {
       "id": "bssa-optical-seismology-2027",
@@ -56,7 +58,8 @@
       ],
       "description": "Technical breakthroughs, novel deployment strategies, and analytical frameworks utilizing optical sensing and DAS in seismological research.",
       "url": "https://www.seismosoc.org/publications/bssa-special-issues/",
-      "verifiedDate": "2026-12-01"
+      "verifiedDate": "2026-12-01",
+      "link": "https://www.seismosoc.org/publications/calls-papers/bssa-call-for-papers-12/"
     },
     {
       "id": "bssa-psha-at-60-2027",
@@ -75,14 +78,15 @@
       ],
       "description": "Historical reflection and forward-looking methodologies scaling PSHA from traditional hazard assessment directly into structural and societal risk metrics.",
       "url": "https://www.seismosoc.org/publications/bssa-special-issues/",
-      "verifiedDate": "2026-12-01"
+      "verifiedDate": "2026-12-01",
+      "link": "https://www.seismosoc.org/publications/calls-papers/bssa-call-for-papers-13/"
     },
     {
       "id": "seismica-cascadia-rolling",
       "title": "Special Issue: The Cascadia Subduction Zone: Grand Challenges and Research Frontiers",
       "journal": "Seismica",
       "journalId": "seismica",
-      "publisher": "Community-Run (Diamond OA \u2014 $0 APC)",
+      "publisher": "Community-Run (Diamond OA — $0 APC)",
       "status": "Rolling / Ongoing",
       "deadline": null,
       "deadlineLabel": "Check Seismica Portal",
@@ -94,7 +98,8 @@
       ],
       "description": "Comprehensive subduction zone studies covering megathrust locking, slow slip, tremors, and seismic hazards ($0 APC Diamond Open Access).",
       "url": "https://seismica.library.mcgill.ca/special-issues",
-      "verifiedDate": "2026-12-01"
+      "verifiedDate": "2026-12-01",
+      "link": "https://seismica.library.mcgill.ca/article/view/827"
     },
     {
       "id": "agu-jgr-special-collections",
@@ -133,7 +138,8 @@
       ],
       "description": "EGU Seismology (SM) and Natural Hazards (NH) divisions host continuous open special issues linked to EGU General Assembly sessions.",
       "url": "https://se.copernicus.org/articles/special_issues.html",
-      "verifiedDate": "2026-12-01"
+      "verifiedDate": "2026-12-01",
+      "link": "https://se.copernicus.org/special_issues.html"
     },
     {
       "id": "elsevier-jaes-tectonophysics-cfp",
