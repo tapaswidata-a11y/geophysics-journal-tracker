@@ -1,0 +1,177 @@
+{
+  "lastUpdated": "2026-12-01",
+  "calls": [
+    {
+      "id": "srl-venezuela-colombia-panama-2026",
+      "title": "Focus Section: The 2026 Venezuela, Colombia, and Panama Earthquakes",
+      "journal": "Seismological Research Letters (SRL)",
+      "journalId": "srl",
+      "publisher": "Seismological Society of America (SSA)",
+      "status": "Closing Soon",
+      "deadline": "2026-12-21",
+      "deadlineLabel": "2026-12-21",
+      "topics": [
+        "Rapid Earthquake Response",
+        "Seismotectonics",
+        "Seismic Hazard",
+        "Waveform Modeling"
+      ],
+      "description": "Multidisciplinary quick-response studies, tectonic contexts, and hazard insights from the 2026 earthquake sequences in northern South America and southern Central America.",
+      "url": "https://www.seismosoc.org/publications/srl-focus-sections/",
+      "verifiedDate": "2026-12-01"
+    },
+    {
+      "id": "srl-optical-seismic-sensing-2027",
+      "title": "Focus Section: New Applications for Advanced Optical Seismic Sensing",
+      "journal": "Seismological Research Letters (SRL)",
+      "journalId": "srl",
+      "publisher": "Seismological Society of America (SSA)",
+      "status": "Open",
+      "deadline": "2027-02-01",
+      "deadlineLabel": "2027-02-01",
+      "topics": [
+        "Optical / DAS",
+        "Ambient Noise",
+        "Instrumentation",
+        "Urban & Borehole Seismology"
+      ],
+      "description": "Emerging implementations of Distributed Acoustic Sensing (DAS) and optical fiber technologies across seismology, noise interferometry, and hazard monitoring.",
+      "url": "https://www.seismosoc.org/publications/srl-focus-sections/",
+      "verifiedDate": "2026-12-01"
+    },
+    {
+      "id": "bssa-optical-seismology-2027",
+      "title": "Special Issue: Advances in Optical Seismology: Methods and Technologies",
+      "journal": "Bulletin of the Seismological Society of America (BSSA)",
+      "journalId": "bssa",
+      "publisher": "Seismological Society of America (SSA)",
+      "status": "Open",
+      "deadline": "2027-02-01",
+      "deadlineLabel": "2027-02-01",
+      "topics": [
+        "Optical / DAS",
+        "Seismic Modeling",
+        "Signal Processing",
+        "Array Seismology"
+      ],
+      "description": "Technical breakthroughs, novel deployment strategies, and analytical frameworks utilizing optical sensing and DAS in seismological research.",
+      "url": "https://www.seismosoc.org/publications/bssa-special-issues/",
+      "verifiedDate": "2026-12-01"
+    },
+    {
+      "id": "bssa-psha-at-60-2027",
+      "title": "Special Issue: Probabilistic Seismic Hazard Analysis at 60: Advancing Methods from Hazard to Risk",
+      "journal": "Bulletin of the Seismological Society of America (BSSA)",
+      "journalId": "bssa",
+      "publisher": "Seismological Society of America (SSA)",
+      "status": "Open",
+      "deadline": "2027-05-01",
+      "deadlineLabel": "2027-05-01",
+      "topics": [
+        "Seismic Hazard",
+        "b-value / Seismicity",
+        "Ground Motion",
+        "Risk Assessment"
+      ],
+      "description": "Historical reflection and forward-looking methodologies scaling PSHA from traditional hazard assessment directly into structural and societal risk metrics.",
+      "url": "https://www.seismosoc.org/publications/bssa-special-issues/",
+      "verifiedDate": "2026-12-01"
+    },
+    {
+      "id": "seismica-cascadia-rolling",
+      "title": "Special Issue: The Cascadia Subduction Zone: Grand Challenges and Research Frontiers",
+      "journal": "Seismica",
+      "journalId": "seismica",
+      "publisher": "Community-Run (Diamond OA \u2014 $0 APC)",
+      "status": "Rolling / Ongoing",
+      "deadline": null,
+      "deadlineLabel": "Check Seismica Portal",
+      "topics": [
+        "Subduction / Collision",
+        "Slow Slip & Tremor",
+        "Seismic Hazard",
+        "Crustal Imaging"
+      ],
+      "description": "Comprehensive subduction zone studies covering megathrust locking, slow slip, tremors, and seismic hazards ($0 APC Diamond Open Access).",
+      "url": "https://seismica.library.mcgill.ca/special-issues",
+      "verifiedDate": "2026-12-01"
+    },
+    {
+      "id": "agu-jgr-special-collections",
+      "title": "AGU Special Collections Portal (JGR: Solid Earth, GRL, G-Cubed, Tectonics)",
+      "journal": "AGU Journals (JGR / GRL / G-Cubed / Tectonics)",
+      "journalId": "jgr-solid-earth",
+      "publisher": "AGU / Wiley",
+      "status": "Rolling / Ongoing",
+      "deadline": null,
+      "deadlineLabel": "Multiple Active Collections",
+      "topics": [
+        "Ambient Noise Tomography",
+        "Receiver Functions",
+        "Coseismic Velocity",
+        "Subduction / Collision",
+        "Ionospheric TEC"
+      ],
+      "description": "AGU maintains dozens of open Special Collections across Solid Earth, GRL, and Space Physics (including post-AGU26 session collections). Check the live portal for open submission windows.",
+      "url": "https://agupubs.onlinelibrary.wiley.com/hub/journal/21699356/special-collections",
+      "verifiedDate": "2026-12-01"
+    },
+    {
+      "id": "egu-solid-earth-special-issues",
+      "title": "EGU Solid Earth & NHESS Active Special Issues",
+      "journal": "Solid Earth (SE) & NHESS",
+      "journalId": "solid-earth",
+      "publisher": "Copernicus / EGU",
+      "status": "Rolling / Ongoing",
+      "deadline": null,
+      "deadlineLabel": "Rolling EGU Division Calls",
+      "topics": [
+        "Seismology",
+        "Crust & Mantle Structure",
+        "Seismic Hazard",
+        "Tectonics"
+      ],
+      "description": "EGU Seismology (SM) and Natural Hazards (NH) divisions host continuous open special issues linked to EGU General Assembly sessions.",
+      "url": "https://se.copernicus.org/articles/special_issues.html",
+      "verifiedDate": "2026-12-01"
+    },
+    {
+      "id": "elsevier-jaes-tectonophysics-cfp",
+      "title": "Asian Tectonics, Subduction & Seismology Special Issues (JAES & Tectonophysics)",
+      "journal": "Journal of Asian Earth Sciences & Tectonophysics",
+      "journalId": "jaes",
+      "publisher": "Elsevier",
+      "status": "Rolling / Ongoing",
+      "deadline": null,
+      "deadlineLabel": "Check Elsevier Special Issues",
+      "topics": [
+        "Indian Subcontinent",
+        "Subduction / Collision",
+        "Ambient Noise Tomography",
+        "Receiver Functions"
+      ],
+      "description": "Active thematic volumes on Asian orogeny, subduction-collision dynamics, and regional seismotectonics. Free to publish under subscription.",
+      "url": "https://www.sciencedirect.com/journal/journal-of-asian-earth-sciences/special-issues",
+      "verifiedDate": "2026-12-01"
+    },
+    {
+      "id": "springer-pageoph-collections",
+      "title": "PAGEOPH & JESS Topical Collections (Seismology, Hazards & Ionosphere)",
+      "journal": "Pure and Applied Geophysics / J. Earth System Science",
+      "journalId": "pageoph",
+      "publisher": "Springer / IAS",
+      "status": "Rolling / Ongoing",
+      "deadline": null,
+      "deadlineLabel": "Rolling Topical Collections",
+      "topics": [
+        "b-value / Seismicity",
+        "Seismic Hazard",
+        "Ionospheric TEC",
+        "Indian Subcontinent"
+      ],
+      "description": "Continuous topical collections from IUGG, IASPEI, AOGS, and Indian Academy of Sciences thematic issues.",
+      "url": "https://link.springer.com/journal/24/collections",
+      "verifiedDate": "2026-12-01"
+    }
+  ]
+}

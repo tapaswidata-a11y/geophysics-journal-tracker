@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeoPublish — Geophysics, TEC, Hazards &amp; NE India Journals Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+            <path d="M8 7h8" />
+            <path d="M8 11h6" />
+          </svg>
+        </div>
+        <div>
+          <h1>GeoPublish Tracker</h1>
+          <p class="subtitle">Journals &amp; Daily CFPs — Seismology, TEC, Earthquake Hazards &amp; NE India</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <span id="last-updated-badge" class="meta-pill">Updated: —</span>
+        <button id="open-add-modal-btn" class="btn btn-primary btn-sm" type="button">+ Add Journal / CFP</button>
+        <button id="theme-toggle" class="btn btn-ghost" type="button" aria-label="Toggle color theme">
+          <span id="theme-icon">☀️</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Stats Overview -->
+    <section class="stats-grid" aria-label="Publishing Summary">
+      <div class="stat-card">
+        <span class="stat-label">Tracked Journals</span>
+        <strong id="stat-journals" class="stat-value">0</strong>
+      </div>
+      <div class="stat-card stat-card-free">
+        <span class="stat-label">High Acceptance Journals</span>
+        <strong id="stat-high-acc" class="stat-value">0</strong>
+      </div>
+      <div class="stat-card stat-card-accent">
+        <span class="stat-label">Requesting Papers (CFPs)</span>
+        <strong id="stat-calls" class="stat-value">0</strong>
+      </div>
+      <div class="stat-card stat-card-urgent">
+        <span class="stat-label">Daily Feed Items</span>
+        <strong id="stat-feed" class="stat-value">0</strong>
+      </div>
+    </section>
+
+    <!-- Navigation Tabs -->
+    <div class="tabs-bar" role="tablist">
+      <button class="tab-btn active" data-tab="journals" role="tab" aria-selected="true">
+        All Journals <span id="journals-count-pill" class="count-pill">0</span>
+      </button>
+      <button class="tab-btn" data-tab="calls" role="tab" aria-selected="false">
+        Requesting Papers (CFPs) <span id="calls-count-pill" class="count-pill">0</span>
+      </button>
+      <button class="tab-btn" data-tab="feed" role="tab" aria-selected="false">
+        Daily Updates Feed <span id="feed-count-pill" class="count-pill">0</span>
+      </button>
+      <button class="tab-btn" data-tab="free" role="tab" aria-selected="false">
+        $0 APC &amp; Waiver-Friendly <span id="free-count-pill" class="count-pill">0</span>
+      </button>
+      <button class="tab-btn" data-tab="pipeline" role="tab" aria-selected="false">
+        My Submission Pipeline <span id="pipeline-count-pill" class="count-pill">0</span>
+      </button>
+    </div>
+
+    <!-- Tab 1: All Journals -->
+    <section id="tab-journals" class="tab-panel active">
+      <div class="controls-bar">
+        <div class="search-wrap">
+          <input
+            id="journal-search"
+            type="search"
+            placeholder="Search NE India, TEC, earthquake hazards, b-value, receiver functions..."
+            aria-label="Search journals"
+          />
+        </div>
+        <div class="select-wrap">
+          <select id="category-filter" aria-label="Filter by subfield">
+            <option value="all">All Subfields</option>
+            <option value="Seismology">Seismology</option>
+            <option value="Solid Earth & Tectonics">Solid Earth &amp; Tectonics</option>
+            <option value="Geodesy & Space/TEC">Geodesy &amp; Space/TEC</option>
+            <option value="Hazards & Risk">Hazards &amp; Risk</option>
+            <option value="Indian & Regional Journals">Indian &amp; Regional Journals</option>
+            <option value="General Geophysics & Earth Science">General Geophysics &amp; Earth Science</option>
+            <option value="Applied & Exploration">Applied &amp; Exploration</option>
+          </select>
+        </div>
+        <div class="select-wrap">
+          <select id="acceptance-filter" aria-label="Filter by acceptance rate">
+            <option value="all">All Acceptance Rates</option>
+            <option value="High">High Acceptance (~45–70%)</option>
+            <option value="Moderate-High">Moderate-High (~35–55%)</option>
+            <option value="Moderate">Moderate (~30–42%)</option>
+          </select>
+        </div>
+        <div class="select-wrap">
+          <select id="journal-sort" aria-label="Sort journals">
+            <option value="acceptance">Sort: Highest Acceptance First</option>
+            <option value="free-first">Sort: Free / $0 APC First</option>
+            <option value="speed">Sort: Fastest Review</option>
+            <option value="name">Sort: Name (A–Z)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="chips-bar" id="fit-chips" aria-label="Quick topic filters">
+        <span class="chips-label">Your topics:</span>
+        <button class="chip-btn active" data-tag="all" type="button">All Topics</button>
+        <button class="chip-btn" data-tag="NE India / Indo-Burma" type="button">NE India / Indo-Burma</button>
+        <button class="chip-btn" data-tag="Ionospheric TEC" type="button">Ionospheric TEC</button>
+        <button class="chip-btn" data-tag="Earthquake Hazards" type="button">Earthquake Hazards</button>
+        <button class="chip-btn" data-tag="b-value / Seismicity" type="button">b-value / Seismicity</button>
+        <button class="chip-btn" data-tag="Ambient Noise Tomography" type="button">Ambient Noise Tomography</button>
+        <button class="chip-btn" data-tag="Receiver Functions" type="button">Receiver Functions</button>
+        <button class="chip-btn" data-tag="Coseismic Velocity" type="button">Coseismic Velocity</button>
+        <button class="chip-btn" data-tag="Subduction / Collision" type="button">Subduction / Collision</button>
+        <button class="chip-btn" data-tag="Optical / DAS" type="button">Optical / DAS</button>
+      </div>
+
+      <div id="journals-grid" class="cards-grid"></div>
+      <p id="journals-empty" class="empty-state hidden">No journals match your current filters.</p>
+    </section>
+
+    <!-- Tab 2: Requesting Papers (CFPs & Special Issues) -->
+    <section id="tab-calls" class="tab-panel">
+      <div class="controls-bar">
+        <div class="search-wrap">
+          <input
+            id="call-search"
+            type="search"
+            placeholder="Search special issues, focus sections, DAS, PSHA, subduction, earthquakes..."
+            aria-label="Search calls for papers"
+          />
+        </div>
+        <div class="select-wrap">
+          <select id="call-status-filter" aria-label="Filter by CFP status">
+            <option value="all">All Statuses</option>
+            <option value="Closing Soon">Closing Soon</option>
+            <option value="Open">Open (Fixed Deadline)</option>
+            <option value="Rolling / Ongoing">Rolling / Ongoing Portals</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="info-banner">
+        <strong>Auto-Updated Daily:</strong> GitHub Actions checks deadlines daily at 02:00 UTC (07:30 IST). Fixed-deadline calls show live countdowns and support <code>.ics</code> calendar export; rolling portals link directly to each publisher's live Special Issues list.
+      </div>
+
+      <div id="calls-grid" class="cards-grid"></div>
+      <p id="calls-empty" class="empty-state hidden">No calls for papers match your search.</p>
+    </section>
+
+    <!-- Tab 3: Daily Updates Feed -->
+    <section id="tab-feed" class="tab-panel">
+      <div class="controls-bar">
+        <div class="search-wrap">
+          <input
+            id="feed-search"
+            type="search"
+            placeholder="Search daily fetched papers &amp; journals (NE India, TEC, hazards, tomography)..."
+            aria-label="Search daily feed"
+          />
+        </div>
+        <div class="select-wrap">
+          <select id="feed-topic-filter" aria-label="Filter daily feed by topic">
+            <option value="all">All Research Topics</option>
+            <option value="NE India & Indo-Burma Seismology">NE India &amp; Indo-Burma Seismology</option>
+            <option value="Ionospheric TEC & Seismo-Ionospheric">Ionospheric TEC &amp; Seismo-Ionospheric</option>
+            <option value="Earthquake Hazards & b-value">Earthquake Hazards &amp; b-value</option>
+            <option value="Ambient Noise & Receiver Functions">Ambient Noise &amp; Receiver Functions</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="info-banner">
+        <strong>Daily Live Research Feed:</strong> Automatically refreshed every day via <code>scripts/daily_update.py</code> (OpenAlex API) to surface newly published papers and active journals in your exact topics—so you can see which journals are actively publishing your kind of work right now.
+      </div>
+
+      <div id="feed-grid" class="cards-grid"></div>
+      <p id="feed-empty" class="empty-state hidden">No daily feed items match your filter. Run <code>python3 scripts/daily_update.py</code> to fetch the latest feed.</p>
+    </section>
+
+    <!-- Tab 4: $0 APC & Waiver-Friendly -->
+    <section id="tab-free" class="tab-panel">
+      <div class="info-banner">
+        <strong>Zero Out-of-Pocket Publishing:</strong> Includes <strong>Diamond OA</strong> journals ($0 APC for everyone, e.g., <em>Seismica</em>, <em>JESS</em>, <em>Himalayan Geology</em>, <em>JIGU</em>, <em>Current Science</em>, <em>Geosystems &amp; Geoenvironment</em>) and <strong>Hybrid</strong> journals where publishing under the standard subscription track costs $0.
+      </div>
+      <div id="free-grid" class="cards-grid"></div>
+    </section>
+
+    <!-- Tab 5: My Submission Pipeline -->
+    <section id="tab-pipeline" class="tab-panel">
+      <div class="pipeline-header">
+        <div>
+          <h2>My Manuscript &amp; Journal Pipeline</h2>
+          <p class="subtitle">Track manuscripts you are preparing, shortlisted journals, and active submissions (saved locally in your browser).</p>
+        </div>
+        <div class="pipeline-actions">
+          <button id="add-pipeline-btn" class="btn btn-primary btn-sm" type="button">+ New Manuscript Entry</button>
+          <button id="export-pipeline-btn" class="btn btn-ghost btn-sm" type="button">Export JSON</button>
+          <label class="btn btn-ghost btn-sm file-btn">
+            Import JSON
+            <input id="import-pipeline-input" type="file" accept="application/json" hidden />
+          </label>
+        </div>
+      </div>
+
+      <div id="pipeline-list" class="pipeline-list"></div>
+      <p id="pipeline-empty" class="empty-state hidden">
+        Your submission pipeline is empty. Click <strong>"+ Shortlist"</strong> on any journal card or <strong>"+ New Manuscript Entry"</strong> above to start tracking.
+      </p>
+    </section>
+  </main>
+
+  <!-- Detail Modal -->
+  <div id="detail-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span id="modal-badge" class="badge"></span>
+          <h2 id="modal-title"></h2>
+          <p id="modal-subtitle" class="subtitle"></p>
+        </div>
+        <button class="btn btn-ghost btn-sm" data-close-modal="true" aria-label="Close modal">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-footer" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Add Custom Journal / CFP Modal -->
+  <div id="add-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="add-modal-title">
+    <div class="modal-backdrop" data-close-add="true"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="add-modal-title">Add Custom Journal or Call for Papers</h2>
+          <p class="subtitle">Saved locally in your browser so your tracker stays tailored to your work.</p>
+        </div>
+        <button class="btn btn-ghost btn-sm" data-close-add="true" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-tabs">
+          <button type="button" class="chip-btn active" data-add-type="journal">Add Journal</button>
+          <button type="button" class="chip-btn" data-add-type="call">Add Call for Papers</button>
+          <button type="button" class="chip-btn" data-add-type="pipeline">Add Manuscript to Pipeline</button>
+        </div>
+
+        <form id="custom-journal-form" class="custom-form">
+          <div class="form-grid">
+            <label>Journal Name *<input name="name" required placeholder="e.g., Himalayan Geology" /></label>
+            <label>Publisher *<input name="publisher" required placeholder="e.g., WIHG" /></label>
+            <label>Subfield *
+              <select name="category">
+                <option value="Seismology">Seismology</option>
+                <option value="Solid Earth & Tectonics">Solid Earth &amp; Tectonics</option>
+                <option value="Geodesy & Space/TEC">Geodesy &amp; Space/TEC</option>
+                <option value="Hazards & Risk">Hazards &amp; Risk</option>
+                <option value="Indian & Regional Journals">Indian &amp; Regional Journals</option>
+                <option value="General Geophysics & Earth Science">General Geophysics &amp; Earth Science</option>
+                <option value="Applied & Exploration">Applied &amp; Exploration</option>
+              </select>
+            </label>
+            <label>Publishing Model *
+              <select name="oaModel">
+                <option value="Diamond OA (Free)">Diamond OA (Free)</option>
+                <option value="Hybrid (Free Subscription / Paid OA)">Hybrid (Free Subscription / Paid OA)</option>
+                <option value="Gold OA (APC)">Gold OA (APC)</option>
+                <option value="Society / Hybrid">Society / Hybrid</option>
+              </select>
+            </label>
+            <label>Journal URL *<input name="url" type="url" required placeholder="https://..." /></label>
+            <label>Special Issues / CFP URL<input name="cfpUrl" type="url" placeholder="https://..." /></label>
+          </div>
+          <label>APC / Fee Note<input name="apcNote" placeholder="e.g., Free under subscription; waivers available" /></label>
+          <label>Topic Tags (comma-separated)<input name="fitTags" placeholder="NE India / Indo-Burma, Ionospheric TEC, Earthquake Hazards" /></label>
+          <label>Scope / Notes<textarea name="scope" rows="2" placeholder="Brief scope..."></textarea></label>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Save Journal</button>
+          </div>
+        </form>
+
+        <form id="custom-call-form" class="custom-form hidden">
+          <div class="form-grid">
+            <label>Special Issue / CFP Title *<input name="title" required placeholder="e.g., Special Issue on Crustal Imaging" /></label>
+            <label>Host Journal *<input name="journal" required placeholder="e.g., Tectonophysics" /></label>
+            <label>Publisher<input name="publisher" placeholder="e.g., Elsevier" /></label>
+            <label>Submission Deadline<input name="deadline" type="date" /></label>
+            <label>Status
+              <select name="status">
+                <option value="Open">Open</option>
+                <option value="Closing Soon">Closing Soon</option>
+                <option value="Rolling / Ongoing">Rolling / Ongoing</option>
+              </select>
+            </label>
+            <label>CFP URL *<input name="url" type="url" required placeholder="https://..." /></label>
+          </div>
+          <label>Topics (comma-separated)<input name="topics" placeholder="NE India, TEC, Earthquake Hazards" /></label>
+          <label>Description<textarea name="description" rows="2" placeholder="What papers are requested?"></textarea></label>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Save Call for Papers</button>
+          </div>
+        </form>
+
+        <form id="custom-pipeline-form" class="custom-form hidden">
+          <div class="form-grid">
+            <label>Manuscript Working Title *<input name="manuscript" required placeholder="e.g., Ionospheric TEC Anomalies in NE India" /></label>
+            <label>Target Journal *<input name="journal" required placeholder="e.g., Advances in Space Research" /></label>
+            <label>Stage
+              <select name="stage">
+                <option value="Shortlisted">Shortlisted</option>
+                <option value="Drafting">Drafting</option>
+                <option value="Submitted">Submitted</option>
+                <option value="Under Review">Under Review</option>
+                <option value="Revision">Revision</option>
+                <option value="Accepted">Accepted</option>
+              </select>
+            </label>
+            <label>Target / Submission Date<input name="targetDate" type="date" /></label>
+          </div>
+          <label>Notes (co-authors, CFP, manuscript ID)<textarea name="notes" rows="2" placeholder="Any notes..."></textarea></label>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Add to Pipeline</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer container">
+    <p>GeoPublish Tracker · Auto-updated daily via GitHub Actions · Data in <code>data/journals.json</code>, <code>data/calls.json</code> &amp; <code>data/live_feed.json</code>.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
