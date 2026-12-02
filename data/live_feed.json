@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-01",
-  "generatedAtUtc": "2026-12-01T07:57:41Z",
+  "lastUpdated": "2026-12-02",
+  "generatedAtUtc": "2026-12-02T23:42:11Z",
   "items": [
     {
       "id": "W7224384497",
@@ -102,40 +102,40 @@
       "url": "https://doi.org/10.30892/auog.36201-943"
     },
     {
-      "id": "W7226057594",
-      "topic": "Ambient Noise & Receiver Functions",
-      "title": "Basaltic crust segregation in lower-mantle driven by Calcium-ferrite rheology",
-      "journal": "UCL Discovery (University College London)",
+      "id": "W7241986049",
+      "topic": "Earthquake Hazards & b-value",
+      "title": "Artificial intelligence and geospatial analytics for disaster-resilient renewable energy infrastructure: solar, wind and hydropower perspectives",
+      "journal": "Frontiers in Earth Science",
       "publicationDate": "2026-12-01",
       "isOA": true,
-      "url": "https://discovery.ucl.ac.uk/id/eprint/10233255/"
+      "url": "https://doi.org/10.3389/feart.2026.2002823"
     },
     {
-      "id": "W7237193080",
+      "id": "W7242011779",
       "topic": "Earthquake Hazards & b-value",
-      "title": "Landslide-Resilient Hillside Housing: An Integrated System of Biopolymer Soil Treatment, Bio-Engineering, Micropiles and Siphon Drainage",
-      "journal": "International Journal for Research in Applied Science and Engineering Technology",
-      "publicationDate": "2026-11-30",
+      "title": "Deconstructing the 2024 Chooralmala Multihazard Cascade.",
+      "journal": "Research Square",
+      "publicationDate": "2026-12-01",
       "isOA": true,
-      "url": "https://doi.org/10.22214/ijraset.2026.85668"
+      "url": "https://doi.org/10.21203/rs.3.rs-11917943/v1"
     },
     {
-      "id": "W7240941409",
+      "id": "W7242028429",
       "topic": "Earthquake Hazards & b-value",
-      "title": "From data-rich to data-sparse: transfer learning and SHAP diagnostics for landslide susceptibility mapping in Himalayan highway corridors",
-      "journal": "Smart Construction and Sustainable Cities",
-      "publicationDate": "2026-11-29",
+      "title": "Utilizing seismic noise data for river discharge estimation in Japan\u2019s mountainous river basins",
+      "journal": "Progress in Earth and Planetary Science",
+      "publicationDate": "2026-12-01",
       "isOA": true,
-      "url": "https://doi.org/10.1007/s44268-026-00109-6"
+      "url": "https://doi.org/10.1186/s40645-026-00859-y"
     },
     {
-      "id": "W7240541512",
-      "topic": "Earthquake Hazards & b-value",
-      "title": "Sedimentary Evidence for Flood\u2010Driven Sediment Delivery From the Greenland Ice Sheet to Disko Bay Fjords",
-      "journal": "Geophysical Research Letters",
-      "publicationDate": "2026-11-28",
+      "id": "W4408662879",
+      "topic": "Ambient Noise & Receiver Functions",
+      "title": "RApid Vs30 Estimation (RAVE) from surface-wave dispersion without inversion: two direct approaches",
+      "journal": "Earth Planets and Space",
+      "publicationDate": "2026-12-01",
       "isOA": true,
-      "url": "https://doi.org/10.1029/2025gl120784"
+      "url": "https://doi.org/10.1186/s40623-026-02582-w"
     },
     {
       "id": "W7240093236",
