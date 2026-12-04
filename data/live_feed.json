@@ -1,25 +1,7 @@
 {
-  "lastUpdated": "2026-12-02",
-  "generatedAtUtc": "2026-12-02T23:42:11Z",
+  "lastUpdated": "2026-12-04",
+  "generatedAtUtc": "2026-12-04T02:46:46Z",
   "items": [
-    {
-      "id": "W7224384497",
-      "topic": "NE India & Indo-Burma Seismology",
-      "title": "Framework for Sustainable Water Management in Some Selected States in Northern Nigeria",
-      "journal": "Water and Environmental Sustainability",
-      "publicationDate": "2027-03-30",
-      "isOA": true,
-      "url": "https://doi.org/10.52293/wes.1206.1100"
-    },
-    {
-      "id": "W7171404413",
-      "topic": "NE India & Indo-Burma Seismology",
-      "title": "Indigenous Knowledge in Transformation. Northeast India",
-      "journal": "Scales of transformation in prehistoric and archaic societies/Scales of transformation",
-      "publicationDate": "2027-03-01",
-      "isOA": true,
-      "url": "https://doi.org/10.59641/8y5797bk"
-    },
     {
       "id": "W7236746714",
       "topic": "Earthquake Hazards & b-value",
@@ -66,33 +48,6 @@
       "url": "https://doi.org/10.5829/ije.2027.40.05b.11"
     },
     {
-      "id": "W7172423059",
-      "topic": "NE India & Indo-Burma Seismology",
-      "title": "Reviving Traditional Institutional Systems as a Strategy for Women\u2019s Empowerment, Mental Health, and Cultural Continuity",
-      "journal": "Cultural Conflict and Integration",
-      "publicationDate": "2026-12-31",
-      "isOA": true,
-      "url": "https://doi.org/10.55121/cci.v3i2.102422"
-    },
-    {
-      "id": "W7225615504",
-      "topic": "NE India & Indo-Burma Seismology",
-      "title": "Post-fire assessment of soil physicochemical properties in Tamgout Forest, Northern Algeria",
-      "journal": "iForest - Biogeosciences and Forestry",
-      "publicationDate": "2026-12-31",
-      "isOA": true,
-      "url": "https://doi.org/10.3832/ifor4956-019"
-    },
-    {
-      "id": "W7240106016",
-      "topic": "NE India & Indo-Burma Seismology",
-      "title": "TOURISM AND HOUSEHOLD PER CAPITA INCOME IN RURAL THAILAND: EVIDENCE FROM INEQUALITY DECOMPOSITION",
-      "journal": "GeoJournal of Tourism and Geosites",
-      "publicationDate": "2026-12-31",
-      "isOA": true,
-      "url": "https://doi.org/10.30892/gtg.68465-1946"
-    },
-    {
       "id": "W7167257389",
       "topic": "Earthquake Hazards & b-value",
       "title": "COMBATING THE ROCKFALL HAZARD: A REVIEW OF APPROACHES AND TECHNOLOGIES USED FOR RISK ASSESSMENTS AND MANAGEMENT",
@@ -100,6 +55,24 @@
       "publicationDate": "2026-12-31",
       "isOA": true,
       "url": "https://doi.org/10.30892/auog.36201-943"
+    },
+    {
+      "id": "W7117233932",
+      "topic": "Ambient Noise & Receiver Functions",
+      "title": "Evaluating the Utility of Synthetic Image Generation for Medical AI: A Review",
+      "journal": "CRC Press eBooks",
+      "publicationDate": "2026-12-02",
+      "isOA": true,
+      "url": "https://doi.org/10.1201/9781042046027-76"
+    },
+    {
+      "id": "W7241972577",
+      "topic": "Earthquake Hazards & b-value",
+      "title": "Explainable GeoAI-driven landslide susceptibility mapping integrating multi-source geospatial data and SHAP in the Eastern Hindu Kush Himalaya region",
+      "journal": "Geomatics Natural Hazards and Risk",
+      "publicationDate": "2026-12-01",
+      "isOA": true,
+      "url": "https://doi.org/10.1080/19475705.2026.2757377"
     },
     {
       "id": "W7241986049",
@@ -118,24 +91,6 @@
       "publicationDate": "2026-12-01",
       "isOA": true,
       "url": "https://doi.org/10.21203/rs.3.rs-11917943/v1"
-    },
-    {
-      "id": "W7242028429",
-      "topic": "Earthquake Hazards & b-value",
-      "title": "Utilizing seismic noise data for river discharge estimation in Japan\u2019s mountainous river basins",
-      "journal": "Progress in Earth and Planetary Science",
-      "publicationDate": "2026-12-01",
-      "isOA": true,
-      "url": "https://doi.org/10.1186/s40645-026-00859-y"
-    },
-    {
-      "id": "W4408662879",
-      "topic": "Ambient Noise & Receiver Functions",
-      "title": "RApid Vs30 Estimation (RAVE) from surface-wave dispersion without inversion: two direct approaches",
-      "journal": "Earth Planets and Space",
-      "publicationDate": "2026-12-01",
-      "isOA": true,
-      "url": "https://doi.org/10.1186/s40623-026-02582-w"
     },
     {
       "id": "W7240093236",
