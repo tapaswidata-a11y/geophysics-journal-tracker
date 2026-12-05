@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-04",
-  "generatedAtUtc": "2026-12-04T02:46:46Z",
+  "lastUpdated": "2026-12-05",
+  "generatedAtUtc": "2026-12-05T10:02:21Z",
   "items": [
+    {
+      "id": "W7224384497",
+      "topic": "NE India & Indo-Burma Seismology",
+      "title": "Framework for Sustainable Water Management in Some Selected States in Northern Nigeria",
+      "journal": "Water and Environmental Sustainability",
+      "publicationDate": "2027-03-30",
+      "isOA": true,
+      "url": "https://doi.org/10.52293/wes.1206.1100"
+    },
+    {
+      "id": "W7171404413",
+      "topic": "NE India & Indo-Burma Seismology",
+      "title": "Indigenous Knowledge in Transformation. Northeast India",
+      "journal": "Scales of transformation in prehistoric and archaic societies/Scales of transformation",
+      "publicationDate": "2027-03-01",
+      "isOA": true,
+      "url": "https://doi.org/10.59641/8y5797bk"
+    },
     {
       "id": "W7236746714",
       "topic": "Earthquake Hazards & b-value",
@@ -10,6 +28,15 @@
       "publicationDate": "2027-01-23",
       "isOA": true,
       "url": "https://doi.org/10.70425/rml.202701.55"
+    },
+    {
+      "id": "W7225622174",
+      "topic": "NE India & Indo-Burma Seismology",
+      "title": "Divergent source contributions of PM 10 mass and particulate-bound mercury: insights from an interpretable machine learning framework for air quality management",
+      "journal": "Environmental Science Advances",
+      "publicationDate": "2027-01-01",
+      "isOA": true,
+      "url": "https://doi.org/10.1039/d6va00419a"
     },
     {
       "id": "W7169852030",
@@ -48,6 +75,24 @@
       "url": "https://doi.org/10.5829/ije.2027.40.05b.11"
     },
     {
+      "id": "W7118583967",
+      "topic": "NE India & Indo-Burma Seismology",
+      "title": "Ornamental Fish Aquaculture: Practices, Management, and Sustainable Development",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publicationDate": "2026-12-31",
+      "isOA": true,
+      "url": "https://doi.org/10.5281/zenodo.18150998"
+    },
+    {
+      "id": "W7118703074",
+      "topic": "NE India & Indo-Burma Seismology",
+      "title": "Research and Reviews in Botany and Zoology",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publicationDate": "2026-12-31",
+      "isOA": true,
+      "url": "https://doi.org/10.5281/zenodo.18161194"
+    },
+    {
       "id": "W7167257389",
       "topic": "Earthquake Hazards & b-value",
       "title": "COMBATING THE ROCKFALL HAZARD: A REVIEW OF APPROACHES AND TECHNOLOGIES USED FOR RISK ASSESSMENTS AND MANAGEMENT",
@@ -57,40 +102,40 @@
       "url": "https://doi.org/10.30892/auog.36201-943"
     },
     {
-      "id": "W7117233932",
+      "id": "W7119525965",
       "topic": "Ambient Noise & Receiver Functions",
-      "title": "Evaluating the Utility of Synthetic Image Generation for Medical AI: A Review",
-      "journal": "CRC Press eBooks",
+      "title": "Innovations and Research in Science and Technology Volume IV",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publicationDate": "2026-12-31",
+      "isOA": true,
+      "url": "https://doi.org/10.5281/zenodo.18162935"
+    },
+    {
+      "id": "W7242083473",
+      "topic": "Earthquake Hazards & b-value",
+      "title": "The Honey Creek deformation zone, Sauk County, Wisconsin, USA: Asymmetric faulting associated with Ordovician liquefaction",
+      "journal": "Geosphere",
       "publicationDate": "2026-12-02",
       "isOA": true,
-      "url": "https://doi.org/10.1201/9781042046027-76"
+      "url": "https://doi.org/10.1130/ges02966.1"
     },
     {
-      "id": "W7241972577",
+      "id": "W7242216852",
       "topic": "Earthquake Hazards & b-value",
-      "title": "Explainable GeoAI-driven landslide susceptibility mapping integrating multi-source geospatial data and SHAP in the Eastern Hindu Kush Himalaya region",
-      "journal": "Geomatics Natural Hazards and Risk",
-      "publicationDate": "2026-12-01",
+      "title": "The influence of geomorphology and related infrastructure on forest fires based on a digital elevation model: The case of Rhodes forest fire",
+      "journal": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
+      "publicationDate": "2026-12-02",
       "isOA": true,
-      "url": "https://doi.org/10.1080/19475705.2026.2757377"
+      "url": "https://doi.org/10.5194/isprs-archives-l-m-1-2026-157-2026"
     },
     {
-      "id": "W7241986049",
+      "id": "W7152582754",
       "topic": "Earthquake Hazards & b-value",
-      "title": "Artificial intelligence and geospatial analytics for disaster-resilient renewable energy infrastructure: solar, wind and hydropower perspectives",
-      "journal": "Frontiers in Earth Science",
+      "title": "Automated Detection of Slow Slip Events From InSAR: Application to the North Anatolian Fault",
+      "journal": "Journal of Geophysical Research Solid Earth",
       "publicationDate": "2026-12-01",
       "isOA": true,
-      "url": "https://doi.org/10.3389/feart.2026.2002823"
-    },
-    {
-      "id": "W7242011779",
-      "topic": "Earthquake Hazards & b-value",
-      "title": "Deconstructing the 2024 Chooralmala Multihazard Cascade.",
-      "journal": "Research Square",
-      "publicationDate": "2026-12-01",
-      "isOA": true,
-      "url": "https://doi.org/10.21203/rs.3.rs-11917943/v1"
+      "url": "https://doi.org/10.1029/2026jb034465"
     },
     {
       "id": "W7240093236",
