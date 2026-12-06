@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-05",
-  "generatedAtUtc": "2026-12-05T10:02:21Z",
+  "lastUpdated": "2026-12-06",
+  "generatedAtUtc": "2026-12-06T09:45:21Z",
   "items": [
     {
       "id": "W7224384497",
@@ -37,6 +37,15 @@
       "publicationDate": "2027-01-01",
       "isOA": true,
       "url": "https://doi.org/10.1039/d6va00419a"
+    },
+    {
+      "id": "W7242641195",
+      "topic": "NE India & Indo-Burma Seismology",
+      "title": "Evaluation of the Phytochemical Properties of Artemisia pallens Essential Oil by GC-MS and Its Antimicrobial Activity against Clinical Isolates of Enteropathogenic Escherichia coli Detected by ELISA",
+      "journal": "Advances in Pharmacology and Pharmacy",
+      "publicationDate": "2027-01-01",
+      "isOA": true,
+      "url": "https://doi.org/10.13189/app.2027.150106"
     },
     {
       "id": "W7169852030",
@@ -84,15 +93,6 @@
       "url": "https://doi.org/10.5281/zenodo.18150998"
     },
     {
-      "id": "W7118703074",
-      "topic": "NE India & Indo-Burma Seismology",
-      "title": "Research and Reviews in Botany and Zoology",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publicationDate": "2026-12-31",
-      "isOA": true,
-      "url": "https://doi.org/10.5281/zenodo.18161194"
-    },
-    {
       "id": "W7167257389",
       "topic": "Earthquake Hazards & b-value",
       "title": "COMBATING THE ROCKFALL HAZARD: A REVIEW OF APPROACHES AND TECHNOLOGIES USED FOR RISK ASSESSMENTS AND MANAGEMENT",
@@ -111,31 +111,40 @@
       "url": "https://doi.org/10.5281/zenodo.18162935"
     },
     {
-      "id": "W7242083473",
+      "id": "W7242715353",
       "topic": "Earthquake Hazards & b-value",
-      "title": "The Honey Creek deformation zone, Sauk County, Wisconsin, USA: Asymmetric faulting associated with Ordovician liquefaction",
-      "journal": "Geosphere",
-      "publicationDate": "2026-12-02",
+      "title": "Hebrew Evangelism",
+      "journal": "ePlace - Preserving, Learning, and Creative Exchange (Asbury Theological Seminary)",
+      "publicationDate": "2026-12-30",
       "isOA": true,
-      "url": "https://doi.org/10.1130/ges02966.1"
+      "url": "https://place.asburyseminary.edu/firstfruitsheritagematerial/258"
     },
     {
-      "id": "W7242216852",
+      "id": "W7242588011",
       "topic": "Earthquake Hazards & b-value",
-      "title": "The influence of geomorphology and related infrastructure on forest fires based on a digital elevation model: The case of Rhodes forest fire",
-      "journal": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
-      "publicationDate": "2026-12-02",
+      "title": "Interpretable landslide susceptibility assessment in Ganzi Prefecture using FR-optimized negative samples and PSO-GBDT",
+      "journal": "Frontiers in Earth Science",
+      "publicationDate": "2026-12-04",
       "isOA": true,
-      "url": "https://doi.org/10.5194/isprs-archives-l-m-1-2026-157-2026"
+      "url": "https://doi.org/10.3389/feart.2026.1851188"
     },
     {
-      "id": "W7152582754",
-      "topic": "Earthquake Hazards & b-value",
-      "title": "Automated Detection of Slow Slip Events From InSAR: Application to the North Anatolian Fault",
-      "journal": "Journal of Geophysical Research Solid Earth",
-      "publicationDate": "2026-12-01",
+      "id": "W7242447366",
+      "topic": "Ionospheric TEC & Seismo-Ionospheric",
+      "title": "Slip rates and seismic moment deficits on major active faults in the southern Baikal Rift System from joint inversion of GPS, seismological, and geological data",
+      "journal": "EarthArXiv (California Digital Library)",
+      "publicationDate": "2026-12-03",
       "isOA": true,
-      "url": "https://doi.org/10.1029/2026jb034465"
+      "url": "https://doi.org/10.31223/x55r8k"
+    },
+    {
+      "id": "W7221075160",
+      "topic": "Earthquake Hazards & b-value",
+      "title": "Public Data Resources for the 26 August 2026 Nepal Hazard Cascade: A Living Scoping Review and Data Catalogue",
+      "journal": "Geosciences",
+      "publicationDate": "2026-12-03",
+      "isOA": true,
+      "url": "https://doi.org/10.3390/geosciences16120508"
     },
     {
       "id": "W7240093236",
@@ -172,15 +181,6 @@
       "publicationDate": "2026-11-01",
       "isOA": true,
       "url": "https://doi.org/10.22541/essoar.15011369/v1"
-    },
-    {
-      "id": "W7235504434",
-      "topic": "Ionospheric TEC & Seismo-Ionospheric",
-      "title": "Ionospheric Response to Offshore Earthquakes: Evidence for Vertical Forcing Control from GNSS-TEC Observations",
-      "journal": "IOP Conference Series Earth and Environmental Science",
-      "publicationDate": "2026-11-01",
-      "isOA": true,
-      "url": "https://doi.org/10.1088/1755-1315/1681/1/012033"
     }
   ]
 }
