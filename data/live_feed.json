@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-06",
-  "generatedAtUtc": "2026-12-06T09:45:21Z",
+  "lastUpdated": "2026-12-07",
+  "generatedAtUtc": "2026-12-07T10:51:47Z",
   "items": [
+    {
+      "id": "W7246203379",
+      "topic": "NE India & Indo-Burma Seismology",
+      "title": "Metabarcoding 16s rRNA and Metabolite Profiling of Indonesian Stingless Bee Honey: Heterotrigona itama, and Tetragonula laeviceps",
+      "journal": "Terra Alimentaria",
+      "publicationDate": "2027-05-30",
+      "isOA": true,
+      "url": "https://doi.org/10.68076/terra.2027.260007"
+    },
     {
       "id": "W7224384497",
       "topic": "NE India & Indo-Burma Seismology",
@@ -21,6 +30,15 @@
       "url": "https://doi.org/10.59641/8y5797bk"
     },
     {
+      "id": "W7246651848",
+      "topic": "NE India & Indo-Burma Seismology",
+      "title": "Pattern of animal bites and post-exposure vaccination delays in Sarakhs County",
+      "journal": "Payesh (Health Monitor) Journal",
+      "publicationDate": "2027-02-01",
+      "isOA": true,
+      "url": "https://doi.org/10.66224/payesh.26.1.131"
+    },
+    {
       "id": "W7236746714",
       "topic": "Earthquake Hazards & b-value",
       "title": "Landslide Susceptibility and Runout Modelling Along the Karakoram Highway Using PS-InSAR and Hybrid CNN-LSTM\u2013XGBoost",
@@ -37,15 +55,6 @@
       "publicationDate": "2027-01-01",
       "isOA": true,
       "url": "https://doi.org/10.1039/d6va00419a"
-    },
-    {
-      "id": "W7242641195",
-      "topic": "NE India & Indo-Burma Seismology",
-      "title": "Evaluation of the Phytochemical Properties of Artemisia pallens Essential Oil by GC-MS and Its Antimicrobial Activity against Clinical Isolates of Enteropathogenic Escherichia coli Detected by ELISA",
-      "journal": "Advances in Pharmacology and Pharmacy",
-      "publicationDate": "2027-01-01",
-      "isOA": true,
-      "url": "https://doi.org/10.13189/app.2027.150106"
     },
     {
       "id": "W7169852030",
@@ -84,15 +93,6 @@
       "url": "https://doi.org/10.5829/ije.2027.40.05b.11"
     },
     {
-      "id": "W7118583967",
-      "topic": "NE India & Indo-Burma Seismology",
-      "title": "Ornamental Fish Aquaculture: Practices, Management, and Sustainable Development",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publicationDate": "2026-12-31",
-      "isOA": true,
-      "url": "https://doi.org/10.5281/zenodo.18150998"
-    },
-    {
       "id": "W7167257389",
       "topic": "Earthquake Hazards & b-value",
       "title": "COMBATING THE ROCKFALL HAZARD: A REVIEW OF APPROACHES AND TECHNOLOGIES USED FOR RISK ASSESSMENTS AND MANAGEMENT",
@@ -120,13 +120,22 @@
       "url": "https://place.asburyseminary.edu/firstfruitsheritagematerial/258"
     },
     {
-      "id": "W7242588011",
+      "id": "W7246384295",
       "topic": "Earthquake Hazards & b-value",
-      "title": "Interpretable landslide susceptibility assessment in Ganzi Prefecture using FR-optimized negative samples and PSO-GBDT",
-      "journal": "Frontiers in Earth Science",
-      "publicationDate": "2026-12-04",
+      "title": "EDUCATION AND CLIMATE RESILIENCE IN ASSAM: INTERNATIONAL FRAMEWORKS AND SDG PRACTICE",
+      "journal": "World Journal of Advanced Research and Reviews",
+      "publicationDate": "2026-12-06",
       "isOA": true,
-      "url": "https://doi.org/10.3389/feart.2026.1851188"
+      "url": "https://doi.org/10.30574/wjarr.2026.32.3.3058"
+    },
+    {
+      "id": "W7242614006",
+      "topic": "Earthquake Hazards & b-value",
+      "title": "The Beginning of the End? Second-Home Communities, Historic Vulnerability, and Resilience",
+      "journal": "Geographies of tourism and global change",
+      "publicationDate": "2026-12-05",
+      "isOA": true,
+      "url": "https://doi.org/10.1007/978-3-032-40275-2_12"
     },
     {
       "id": "W7242447366",
@@ -136,15 +145,6 @@
       "publicationDate": "2026-12-03",
       "isOA": true,
       "url": "https://doi.org/10.31223/x55r8k"
-    },
-    {
-      "id": "W7221075160",
-      "topic": "Earthquake Hazards & b-value",
-      "title": "Public Data Resources for the 26 August 2026 Nepal Hazard Cascade: A Living Scoping Review and Data Catalogue",
-      "journal": "Geosciences",
-      "publicationDate": "2026-12-03",
-      "isOA": true,
-      "url": "https://doi.org/10.3390/geosciences16120508"
     },
     {
       "id": "W7240093236",
