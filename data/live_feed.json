@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-10",
-  "generatedAtUtc": "2026-12-10T16:15:42Z",
+  "lastUpdated": "2026-12-11",
+  "generatedAtUtc": "2026-12-11T17:29:49Z",
   "items": [
     {
       "id": "W7246203379",
@@ -120,22 +120,22 @@
       "url": "https://place.asburyseminary.edu/firstfruitsheritagematerial/258"
     },
     {
-      "id": "W7249367532",
+      "id": "W4411185978",
       "topic": "Earthquake Hazards & b-value",
-      "title": "Ch3 - Water Extremes and Shared Risk: Hazards, Exposure, Vulnerability, and Responses in the Ganges Basin",
-      "journal": "Preprint / Repository",
-      "publicationDate": "2026-12-09",
+      "title": "Leveraging social media for geoscience communication: insights from the British Geological Survey's multi-hazard and resilience campaigns",
+      "journal": "Geoscience Communication",
+      "publicationDate": "2026-12-10",
       "isOA": true,
-      "url": "https://doi.org/10.53055/icimod.1172"
+      "url": "https://doi.org/10.5194/gc-9-551-2026"
     },
     {
-      "id": "W7249629504",
+      "id": "W7250209122",
       "topic": "Earthquake Hazards & b-value",
-      "title": "Ch2- Climate, Cryosphere, and Basin Hydrology: From Shifting Sources to Changing Flow",
+      "title": "The Indus - Source to Sea: A Basin Assessment of Water, Its Use, and Risk in a Changing Climate",
       "journal": "Preprint / Repository",
-      "publicationDate": "2026-12-09",
+      "publicationDate": "2026-12-10",
       "isOA": true,
-      "url": "https://doi.org/10.53055/icimod.1171"
+      "url": "https://doi.org/10.53055/icimod.1155"
     },
     {
       "id": "W7242447366",
@@ -145,6 +145,15 @@
       "publicationDate": "2026-12-03",
       "isOA": true,
       "url": "https://doi.org/10.31223/x55r8k"
+    },
+    {
+      "id": "W7249901041",
+      "topic": "Ionospheric TEC & Seismo-Ionospheric",
+      "title": "SWIPE: Spatial Wavelet\u2013Fourier Ionospheric Parameter Estimation of Disturbance Scales and Orientations From GNSS TEC Maps",
+      "journal": "Journal of Geophysical Research Space Physics",
+      "publicationDate": "2026-12-01",
+      "isOA": true,
+      "url": "https://doi.org/10.1029/2026ja036071"
     },
     {
       "id": "W7240093236",
@@ -172,15 +181,6 @@
       "publicationDate": "2026-11-04",
       "isOA": true,
       "url": "https://doi.org/10.1088/1402-4896/aeba49"
-    },
-    {
-      "id": "W7225061511",
-      "topic": "Ionospheric TEC & Seismo-Ionospheric",
-      "title": "The 2025 Mw 7.7 Myanmar Earthquake: Finite Fault Versus Point Source in Modeling Coseismic Ionospheric Disturbances",
-      "journal": "ESS Open Archive",
-      "publicationDate": "2026-11-01",
-      "isOA": true,
-      "url": "https://doi.org/10.22541/essoar.15011369/v1"
     }
   ]
 }
