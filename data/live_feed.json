@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-11",
-  "generatedAtUtc": "2026-12-11T17:29:49Z",
+  "lastUpdated": "2026-12-12",
+  "generatedAtUtc": "2026-12-12T16:21:44Z",
   "items": [
     {
       "id": "W7246203379",
@@ -42,7 +42,7 @@
       "id": "W7236746714",
       "topic": "Earthquake Hazards & b-value",
       "title": "Landslide Susceptibility and Runout Modelling Along the Karakoram Highway Using PS-InSAR and Hybrid CNN-LSTM\u2013XGBoost",
-      "journal": "Rock mechanics letters.",
+      "journal": "Rock Mechanics Letters",
       "publicationDate": "2027-01-23",
       "isOA": true,
       "url": "https://doi.org/10.70425/rml.202701.55"
@@ -57,6 +57,15 @@
       "url": "https://doi.org/10.1039/d6va00419a"
     },
     {
+      "id": "W7250090952",
+      "topic": "Earthquake Hazards & b-value",
+      "title": "Over Two Decades of Natural Disasters in Middle East, North Africa, Afghanistan and Pakistan: A Retrospective Descriptive Study (2000\u20132024)",
+      "journal": "Health in Emergencies & Disasters Quarterly",
+      "publicationDate": "2027-01-01",
+      "isOA": true,
+      "url": "https://doi.org/10.22034/hdq.2026.716.1"
+    },
+    {
       "id": "W7169852030",
       "topic": "Ambient Noise & Receiver Functions",
       "title": "A Comparative Analysis between Ordinary Least Squares and General Least Squares for Determining the Vertical Deflection in Geodetic Applications",
@@ -69,7 +78,7 @@
       "id": "W7216058054",
       "topic": "Ambient Noise & Receiver Functions",
       "title": "Prevalence of the Mandibular Bifid Canal: A Cross Sectional Study in Ecuador",
-      "journal": "Jordan journal of dentistry.",
+      "journal": "Jordan Journal of Dentistry",
       "publicationDate": "2027-01-01",
       "isOA": true,
       "url": "https://doi.org/10.14525/jjd.84"
@@ -78,7 +87,7 @@
       "id": "W7216137413",
       "topic": "Ambient Noise & Receiver Functions",
       "title": "Comparison of Vicryl Plus Suture and Silk Suture for Closure of Surgical Wound after Removal of Impacted Lower Third Molars: A Clinical Comparative Study",
-      "journal": "Jordan journal of dentistry.",
+      "journal": "Jordan Journal of Dentistry",
       "publicationDate": "2027-01-01",
       "isOA": true,
       "url": "https://doi.org/10.14525/jjd.83"
@@ -93,6 +102,15 @@
       "url": "https://doi.org/10.5829/ije.2027.40.05b.11"
     },
     {
+      "id": "W7250181600",
+      "topic": "Ambient Noise & Receiver Functions",
+      "title": "Spectroscopic Methods for Autonomous and Robotized Selective Mining",
+      "journal": "ORBi (University of Li\u00e8ge)",
+      "publicationDate": "2027-01-01",
+      "isOA": true,
+      "url": "https://orbi.uliege.be/handle/2268/351768"
+    },
+    {
       "id": "W7167257389",
       "topic": "Earthquake Hazards & b-value",
       "title": "COMBATING THE ROCKFALL HAZARD: A REVIEW OF APPROACHES AND TECHNOLOGIES USED FOR RISK ASSESSMENTS AND MANAGEMENT",
@@ -100,15 +118,6 @@
       "publicationDate": "2026-12-31",
       "isOA": true,
       "url": "https://doi.org/10.30892/auog.36201-943"
-    },
-    {
-      "id": "W7119525965",
-      "topic": "Ambient Noise & Receiver Functions",
-      "title": "Innovations and Research in Science and Technology Volume IV",
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publicationDate": "2026-12-31",
-      "isOA": true,
-      "url": "https://doi.org/10.5281/zenodo.18162935"
     },
     {
       "id": "W7242715353",
@@ -120,22 +129,13 @@
       "url": "https://place.asburyseminary.edu/firstfruitsheritagematerial/258"
     },
     {
-      "id": "W4411185978",
+      "id": "W1941282189",
       "topic": "Earthquake Hazards & b-value",
-      "title": "Leveraging social media for geoscience communication: insights from the British Geological Survey's multi-hazard and resilience campaigns",
-      "journal": "Geoscience Communication",
-      "publicationDate": "2026-12-10",
+      "title": "COMPARATIVE ANALYSIS OF THE SEISMIC HAZARD OF CENTRAL CHINA",
+      "journal": "UEA Digital Repository (University of East Anglia)",
+      "publicationDate": "2026-12-11",
       "isOA": true,
-      "url": "https://doi.org/10.5194/gc-9-551-2026"
-    },
-    {
-      "id": "W7250209122",
-      "topic": "Earthquake Hazards & b-value",
-      "title": "The Indus - Source to Sea: A Basin Assessment of Water, Its Use, and Risk in a Changing Climate",
-      "journal": "Preprint / Repository",
-      "publicationDate": "2026-12-10",
-      "isOA": true,
-      "url": "https://doi.org/10.53055/icimod.1155"
+      "url": "https://doi.org/10.71846/14-wcee-0476"
     },
     {
       "id": "W7242447366",
