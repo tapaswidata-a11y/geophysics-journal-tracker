@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-14",
-  "generatedAtUtc": "2026-12-14T16:44:03Z",
+  "lastUpdated": "2026-12-15",
+  "generatedAtUtc": "2026-12-15T21:04:38Z",
   "items": [
     {
       "id": "W7246203379",
@@ -24,7 +24,7 @@
       "id": "W7171404413",
       "topic": "NE India & Indo-Burma Seismology",
       "title": "Indigenous Knowledge in Transformation. Northeast India",
-      "journal": "Scales of transformation in prehistoric and archaic societies/Scales of transformation",
+      "journal": "Scales of Transformation",
       "publicationDate": "2027-03-01",
       "isOA": true,
       "url": "https://doi.org/10.59641/8y5797bk"
@@ -129,13 +129,22 @@
       "url": "https://place.asburyseminary.edu/firstfruitsheritagematerial/258"
     },
     {
-      "id": "W7250734686",
-      "topic": "Earthquake Hazards & b-value",
-      "title": "Practices of Rebel Environmental Governance",
-      "journal": "Springer eBooks",
-      "publicationDate": "2026-12-13",
+      "id": "W7252275867",
+      "topic": "Ionospheric TEC & Seismo-Ionospheric",
+      "title": "From differential measurements to intelligent geodetic inference: a comprehensive review of InSAR evolution, challenges, and future paradigms",
+      "journal": "Geo-spatial Information Science",
+      "publicationDate": "2026-12-14",
       "isOA": true,
-      "url": "https://doi.org/10.1007/978-3-032-39361-6_4"
+      "url": "https://doi.org/10.1080/10095020.2026.2774637"
+    },
+    {
+      "id": "W7251704920",
+      "topic": "Earthquake Hazards & b-value",
+      "title": "Characterizing buried ice and hydrological processes in a glacier to periglacial transition zone",
+      "journal": "Journal of Glaciology",
+      "publicationDate": "2026-12-14",
+      "isOA": true,
+      "url": "https://doi.org/10.1017/jog.2026.10240"
     },
     {
       "id": "W7242447366",
@@ -172,15 +181,6 @@
       "publicationDate": "2026-11-22",
       "isOA": true,
       "url": "https://doi.org/10.5281/zenodo.24447946"
-    },
-    {
-      "id": "W7138904213",
-      "topic": "Ionospheric TEC & Seismo-Ionospheric",
-      "title": "Seismic source characterization and aftershock relocation of the 2019 Mw 5.8 Mirpur earthquake sequence, Pakistan",
-      "journal": "Physica Scripta",
-      "publicationDate": "2026-11-04",
-      "isOA": true,
-      "url": "https://doi.org/10.1088/1402-4896/aeba49"
     }
   ]
 }
