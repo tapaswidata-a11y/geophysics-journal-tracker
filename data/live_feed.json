@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-15",
-  "generatedAtUtc": "2026-12-15T21:04:38Z",
+  "lastUpdated": "2026-12-16",
+  "generatedAtUtc": "2026-12-16T13:04:44Z",
   "items": [
     {
       "id": "W7246203379",
@@ -48,13 +48,13 @@
       "url": "https://doi.org/10.70425/rml.202701.55"
     },
     {
-      "id": "W7225622174",
+      "id": "W7252470163",
       "topic": "NE India & Indo-Burma Seismology",
-      "title": "Divergent source contributions of PM 10 mass and particulate-bound mercury: insights from an interpretable machine learning framework for air quality management",
-      "journal": "Environmental Science Advances",
-      "publicationDate": "2027-01-01",
+      "title": "Polyherbal Tablets Formulation Targeting Oxidative Stress and Neuroinflammation in Parkinson\u2019s Disease: Formulation, Optimization, and in vitro Evaluation",
+      "journal": "Indian Journal of Pharmaceutical Education and Research",
+      "publicationDate": "2027-01-10",
       "isOA": true,
-      "url": "https://doi.org/10.1039/d6va00419a"
+      "url": "https://doi.org/10.5530/ijper.20275359"
     },
     {
       "id": "W7250090952",
@@ -129,6 +129,15 @@
       "url": "https://place.asburyseminary.edu/firstfruitsheritagematerial/258"
     },
     {
+      "id": "W7203473845",
+      "topic": "Earthquake Hazards & b-value",
+      "title": "Cascading hazards, contested futures: media analysis of the 2025 Blatten disaster in the Swiss Alps",
+      "journal": "Geoenvironmental Disasters",
+      "publicationDate": "2026-12-15",
+      "isOA": true,
+      "url": "https://doi.org/10.1186/s40677-026-00426-z"
+    },
+    {
       "id": "W7252275867",
       "topic": "Ionospheric TEC & Seismo-Ionospheric",
       "title": "From differential measurements to intelligent geodetic inference: a comprehensive review of InSAR evolution, challenges, and future paradigms",
@@ -136,15 +145,6 @@
       "publicationDate": "2026-12-14",
       "isOA": true,
       "url": "https://doi.org/10.1080/10095020.2026.2774637"
-    },
-    {
-      "id": "W7251704920",
-      "topic": "Earthquake Hazards & b-value",
-      "title": "Characterizing buried ice and hydrological processes in a glacier to periglacial transition zone",
-      "journal": "Journal of Glaciology",
-      "publicationDate": "2026-12-14",
-      "isOA": true,
-      "url": "https://doi.org/10.1017/jog.2026.10240"
     },
     {
       "id": "W7242447366",
