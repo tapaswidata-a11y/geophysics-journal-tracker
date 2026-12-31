@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-30",
-  "generatedAtUtc": "2026-12-30T08:54:06Z",
+  "lastUpdated": "2026-12-31",
+  "generatedAtUtc": "2026-12-31T08:52:26Z",
   "items": [
     {
       "id": "W7246203379",
@@ -39,6 +39,15 @@
       "url": "https://doi.org/10.66224/payesh.26.1.131"
     },
     {
+      "id": "W7236746714",
+      "topic": "Earthquake Hazards & b-value",
+      "title": "Landslide Susceptibility and Runout Modelling Along the Karakoram Highway Using PS-InSAR and Hybrid CNN-LSTM\u2013XGBoost",
+      "journal": "Rock Mechanics Letters",
+      "publicationDate": "2027-01-23",
+      "isOA": true,
+      "url": "https://doi.org/10.70425/rml.202701.55"
+    },
+    {
       "id": "W7252470163",
       "topic": "NE India & Indo-Burma Seismology",
       "title": "Polyherbal Tablets Formulation Targeting Oxidative Stress and Neuroinflammation in Parkinson\u2019s Disease: Formulation, Optimization, and in vitro Evaluation",
@@ -46,6 +55,42 @@
       "publicationDate": "2027-01-10",
       "isOA": true,
       "url": "https://doi.org/10.5530/ijper.20275359"
+    },
+    {
+      "id": "W7250090952",
+      "topic": "Earthquake Hazards & b-value",
+      "title": "Over Two Decades of Natural Disasters in Middle East, North Africa, Afghanistan and Pakistan: A Retrospective Descriptive Study (2000\u20132024)",
+      "journal": "Health in Emergencies & Disasters Quarterly",
+      "publicationDate": "2027-01-01",
+      "isOA": true,
+      "url": "https://doi.org/10.22034/hdq.2026.716.1"
+    },
+    {
+      "id": "W7167257389",
+      "topic": "Earthquake Hazards & b-value",
+      "title": "COMBATING THE ROCKFALL HAZARD: A REVIEW OF APPROACHES AND TECHNOLOGIES USED FOR RISK ASSESSMENTS AND MANAGEMENT",
+      "journal": "Analele Universit\u0103\u0163ii din Oradea, Seria Geografie",
+      "publicationDate": "2026-12-31",
+      "isOA": true,
+      "url": "https://doi.org/10.30892/auog.36201-943"
+    },
+    {
+      "id": "W7214773713",
+      "topic": "Earthquake Hazards & b-value",
+      "title": "Unprecedented storm impact in the Mediterranean revealed by models and seismic noise during Cyclone Harry",
+      "journal": "Communications Earth & Environment",
+      "publicationDate": "2026-12-30",
+      "isOA": true,
+      "url": "https://doi.org/10.1038/s43247-026-04187-3"
+    },
+    {
+      "id": "W7219011815",
+      "topic": "Earthquake Hazards & b-value",
+      "title": "Long-term, national-scale records of landslide persistence and dynamic hazard in a mountain landscape",
+      "journal": "Communications Earth & Environment",
+      "publicationDate": "2026-12-30",
+      "isOA": true,
+      "url": "https://doi.org/10.1038/s43247-026-04109-3"
     }
   ]
 }
