@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31",
-  "generatedAtUtc": "2026-12-31T08:52:26Z",
+  "lastUpdated": "2027-01-01",
+  "generatedAtUtc": "2027-01-01T09:09:25Z",
   "items": [
     {
       "id": "W7246203379",
@@ -66,6 +66,51 @@
       "url": "https://doi.org/10.22034/hdq.2026.716.1"
     },
     {
+      "id": "W7169852030",
+      "topic": "Ambient Noise & Receiver Functions",
+      "title": "A Comparative Analysis between Ordinary Least Squares and General Least Squares for Determining the Vertical Deflection in Geodetic Applications",
+      "journal": "International Journal of Engineering",
+      "publicationDate": "2027-01-01",
+      "isOA": true,
+      "url": "https://doi.org/10.5829/ije.2027.40.02b.14"
+    },
+    {
+      "id": "W7216058054",
+      "topic": "Ambient Noise & Receiver Functions",
+      "title": "Prevalence of the Mandibular Bifid Canal: A Cross Sectional Study in Ecuador",
+      "journal": "Jordan Journal of Dentistry",
+      "publicationDate": "2027-01-01",
+      "isOA": true,
+      "url": "https://doi.org/10.14525/jjd.84"
+    },
+    {
+      "id": "W7223555308",
+      "topic": "Ambient Noise & Receiver Functions",
+      "title": "Detection of Unmarked Non-Metallic Underground Pipelines Using Fine-Grained Strontium Ferrite-Based Powders",
+      "journal": "International Journal of Engineering",
+      "publicationDate": "2027-01-01",
+      "isOA": true,
+      "url": "https://doi.org/10.5829/ije.2027.40.05b.11"
+    },
+    {
+      "id": "W7250181600",
+      "topic": "Ambient Noise & Receiver Functions",
+      "title": "Spectroscopic Methods for Autonomous and Robotized Selective Mining",
+      "journal": "ORBi (University of Li\u00e8ge)",
+      "publicationDate": "2027-01-01",
+      "isOA": true,
+      "url": "https://orbi.uliege.be/handle/2268/351768"
+    },
+    {
+      "id": "W7254328927",
+      "topic": "Ambient Noise & Receiver Functions",
+      "title": "Ceramic aerogels for coupled extreme environments: structural evolution, heat transport and service reliability",
+      "journal": "RSC Advances",
+      "publicationDate": "2027-01-01",
+      "isOA": true,
+      "url": "https://doi.org/10.1039/d6ra11174b"
+    },
+    {
       "id": "W7167257389",
       "topic": "Earthquake Hazards & b-value",
       "title": "COMBATING THE ROCKFALL HAZARD: A REVIEW OF APPROACHES AND TECHNOLOGIES USED FOR RISK ASSESSMENTS AND MANAGEMENT",
@@ -75,22 +120,67 @@
       "url": "https://doi.org/10.30892/auog.36201-943"
     },
     {
-      "id": "W7214773713",
+      "id": "W7225859615",
       "topic": "Earthquake Hazards & b-value",
-      "title": "Unprecedented storm impact in the Mediterranean revealed by models and seismic noise during Cyclone Harry",
-      "journal": "Communications Earth & Environment",
-      "publicationDate": "2026-12-30",
+      "title": "Seismic evidence for a two-stage origin of the October 2026 Budhi Gandaki landslide in the Nepal Himalaya",
+      "journal": "Seismica",
+      "publicationDate": "2026-12-31",
       "isOA": true,
-      "url": "https://doi.org/10.1038/s43247-026-04187-3"
+      "url": "https://doi.org/10.26443/seismica.v5i2.3694"
     },
     {
-      "id": "W7219011815",
+      "id": "W7255233926",
       "topic": "Earthquake Hazards & b-value",
-      "title": "Long-term, national-scale records of landslide persistence and dynamic hazard in a mountain landscape",
-      "journal": "Communications Earth & Environment",
-      "publicationDate": "2026-12-30",
+      "title": "Groundwater in Nepal: A Data-Driven Review of Status, Governance Gaps, and Pathways to Integrated Management",
+      "journal": "Journal of Water Engineering and Management",
+      "publicationDate": "2026-12-31",
       "isOA": true,
-      "url": "https://doi.org/10.1038/s43247-026-04109-3"
+      "url": "https://doi.org/10.47884/jweam.v7i3pp63-75"
+    },
+    {
+      "id": "W7254251983",
+      "topic": "Ionospheric TEC & Seismo-Ionospheric",
+      "title": "New continuous Doppler sounding system for ionospheric research measuring wave polarisation: Performance shown on an analysis of LSTIDs during moderate geomagnetic storm",
+      "journal": "Preprint / Repository",
+      "publicationDate": "2026-12-24",
+      "isOA": true,
+      "url": "https://doi.org/10.5194/egusphere-2026-7596"
+    },
+    {
+      "id": "W7254152793",
+      "topic": "Ionospheric TEC & Seismo-Ionospheric",
+      "title": "Near-, Middle-, and Far-Field Ionospheric Disturbances Associated with the Great 2025 Kamchatka Mw 8.8 Earthquake From GNSS data",
+      "journal": "Geophysical Journal International",
+      "publicationDate": "2026-12-23",
+      "isOA": true,
+      "url": "https://doi.org/10.1093/gji/ggag555"
+    },
+    {
+      "id": "W7254160846",
+      "topic": "Ionospheric TEC & Seismo-Ionospheric",
+      "title": "Project I: Data & Evidence Expansion \u2014 Ionospheric Anomalies and M5.0+ Earthquakes, 1999\u20132026 (Formal Methodology Paper)",
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "publicationDate": "2026-12-23",
+      "isOA": true,
+      "url": "https://doi.org/10.5281/zenodo.25583886"
+    },
+    {
+      "id": "W7252275867",
+      "topic": "Ionospheric TEC & Seismo-Ionospheric",
+      "title": "From differential measurements to intelligent geodetic inference: a comprehensive review of InSAR evolution, challenges, and future paradigms",
+      "journal": "Geo-spatial Information Science",
+      "publicationDate": "2026-12-14",
+      "isOA": true,
+      "url": "https://doi.org/10.1080/10095020.2026.2774637"
+    },
+    {
+      "id": "W7249901041",
+      "topic": "Ionospheric TEC & Seismo-Ionospheric",
+      "title": "SWIPE: Spatial Wavelet\u2013Fourier Ionospheric Parameter Estimation of Disturbance Scales and Orientations From GNSS TEC Maps",
+      "journal": "Journal of Geophysical Research: Space Physics",
+      "publicationDate": "2026-12-09",
+      "isOA": true,
+      "url": "https://doi.org/10.1029/2026ja036071"
     }
   ]
 }
