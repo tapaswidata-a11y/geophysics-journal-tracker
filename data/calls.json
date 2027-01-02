@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01",
+  "lastUpdated": "2027-01-02",
   "calls": [
     {
       "id": "srl-venezuela-colombia-panama-2026",
@@ -27,7 +27,7 @@
       "journal": "Seismological Research Letters (SRL)",
       "journalId": "srl",
       "publisher": "Seismological Society of America (SSA)",
-      "status": "Open",
+      "status": "Closing Soon",
       "deadline": "2027-02-01",
       "deadlineLabel": "2027-02-01",
       "topics": [
@@ -47,7 +47,7 @@
       "journal": "Bulletin of the Seismological Society of America (BSSA)",
       "journalId": "bssa",
       "publisher": "Seismological Society of America (SSA)",
-      "status": "Open",
+      "status": "Closing Soon",
       "deadline": "2027-02-01",
       "deadlineLabel": "2027-02-01",
       "topics": [
